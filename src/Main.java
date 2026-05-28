@@ -1,10 +1,11 @@
-public class Main {
+import java.util.Scanner;
+
+public  class Main{
     public static void main(String[] args){
+        Scanner scanner = new Scanner(System.in);
+        Calculator calculator = new Calculator();
+        InputHandler input = new InputHandler();
 
-        System.out.println("================================");
-        System.out.println("   WELCOME TO SMART CALCULATOR  ");
-        System.out.println("================================");
-
+        boolean running = true;
     }
 }
-
