@@ -1,6 +1,5 @@
 public class Calculator
 {
-
     public double add(double a , double b ){
         return a + b;
     }
@@ -12,8 +11,7 @@ public class Calculator
     }
     public double divide(double a ,double b){
         if(b == 0){
-            System.out.println("Cannot divide by zero.");
-            return 0;
+            throw new ArithmeticException("Division by zero not allowed.");
         }
         return a / b ;
     }
